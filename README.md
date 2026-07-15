@@ -1,46 +1,56 @@
-# Getting Started with Create React App
+# Rest API react app
+##  Description
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Rest API app is a frontend app which provides user fetching with Rest api.
 
-## Available Scripts
+##  Table of Contents
 
-In the project directory, you can run:
+- [Description](#description)
+- [Features](#features)
+- [Tech Stack](#tech-stack)
+- [Clone Project](#clone-project)
+- [Installation](#installation)
+- [Start Project](#start-project)
+- [Contact Information](#contact-information)
+- [Contibutions](#contributions)
 
-### `npm start`
+## Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+- Get user details from Rest api with different pages.
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+##  Tech Stack
 
-### `npm test`
+- **React** with Typescript
+- Node.js (for execution)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
-### `npm run build`
+##  Clone Project
+- Clone the project and change directory to rest-api-user-app
+```bash
+git clone https://github.com/ChandanaThoti/rest-api-user-app.git
+cd rest-api-user-app
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+##  Installation
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```bash
+npm install
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+##  Start Project
 
-### `npm run eject`
+1. **Start the application** using:
+```bash
+   npm start       # Start the application 
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+##  Contact Information
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- Owner: Thoti Chandana 
+- GitHub:- [@ChandanaThoti](https://github.com/ChandanaThoti)
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+## Contribution
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
+Contributions are welcome!  
+- If you have suggestions, bug reports, or would like to add new features, please open an issue or submit a pull request.  
+- Make sure to follow the existing code style and include relevant tests for any new functionality.
